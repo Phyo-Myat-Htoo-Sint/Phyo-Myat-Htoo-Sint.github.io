@@ -1,0 +1,473 @@
+<!doctype html>
+<html lang="en" data-theme="dark">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Phyo Myat Htoo Sint | Junior Software Developer & CSE Student</title>
+    <meta name="description" content="Personal developer portfolio of Phyo Myat Htoo Sint, 5th-year Computer Science & Engineering student at MIIT specializing in mobile and web development." />
+    <meta property="og:title" content="Phyo Myat Htoo Sint | Junior Software Developer Portfolio" />
+    <meta property="og:description" content="Modern personal developer portfolio showcasing software projects, skills, education, and experience." />
+    <meta property="og:type" content="website" />
+    <meta name="twitter:card" content="summary_large_image" />
+
+    <!-- Google Fonts Preconnect -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500;600&family=Plus+Jakarta+Sans:wght@300;400;500;600;700;800&display=swap" rel="stylesheet" />
+
+    <!-- Custom Portfolio Stylesheet -->
+    <link rel="stylesheet" href="style.css?v=9" />
+  </head>
+  <body>
+    <!-- Top Navigation Bar -->
+    <header class="navbar">
+      <div class="container nav-container">
+        <!-- Logo / Name -->
+        <a href="#home" class="nav-logo" aria-label="Home">
+          <span>PMHS</span>
+          <span class="logo-bracket">/&gt;</span>
+        </a>
+
+        <!-- Desktop & Mobile Navigation Links -->
+        <nav>
+          <ul class="nav-menu" id="nav-menu">
+            <li><a href="#home" class="nav-link active">Home</a></li>
+            <li><a href="#about" class="nav-link">About</a></li>
+            <li><a href="#skills" class="nav-link">Skills</a></li>
+            <li><a href="#projects" class="nav-link">Projects</a></li>
+            <li><a href="#education" class="nav-link">Education</a></li>
+            <li><a href="#contact" class="nav-link">Contact</a></li>
+          </ul>
+        </nav>
+
+        <!-- Navigation Actions (Theme Toggle & Mobile Menu) -->
+        <div class="nav-actions">
+          <button id="theme-toggle-btn" class="theme-toggle-btn" aria-label="Toggle dark/light theme" title="Toggle theme">
+            <!-- Sun Icon (shown in dark mode to switch to light) -->
+            <svg class="theme-icon-sun" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+              <circle cx="12" cy="12" r="5"></circle>
+              <line x1="12" y1="1" x2="12" y2="3"></line>
+              <line x1="12" y1="21" x2="12" y2="23"></line>
+              <line x1="4.22" y1="4.22" x2="5.64" y2="5.64"></line>
+              <line x1="18.36" y1="18.36" x2="19.78" y2="19.78"></line>
+              <line x1="1" y1="12" x2="3" y2="12"></line>
+              <line x1="21" y1="12" x2="23" y2="12"></line>
+              <line x1="4.22" y1="19.78" x2="5.64" y2="18.36"></line>
+              <line x1="18.36" y1="5.64" x2="19.78" y2="4.22"></line>
+            </svg>
+            <!-- Moon Icon (shown in light mode to switch to dark) -->
+            <svg class="theme-icon-moon" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+              <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"></path>
+            </svg>
+          </button>
+
+          <!-- Mobile Hamburger Toggle -->
+          <button id="hamburger-btn" class="hamburger" aria-label="Toggle navigation menu" aria-expanded="false">
+            <span class="hamburger-line"></span>
+            <span class="hamburger-line"></span>
+            <span class="hamburger-line"></span>
+          </button>
+        </div>
+      </div>
+    </header>
+
+    <main id="main-content">
+      <!-- 1. HERO SECTION -->
+      <section id="home" class="section hero-section">
+        <div class="container hero-grid">
+          <div class="hero-content reveal">
+            <div class="hero-intro-badge">
+              <span>&lt;Hello World /&gt;</span>
+            </div>
+            <h1 class="hero-name">
+              Hi, I'm <span class="gradient-text">Phyo Myat Htoo Sint</span>
+            </h1>
+            <div class="hero-title">
+              <span>Computer Science Student</span>
+              <span class="hero-title-separator">|</span>
+              <span class="gradient-text">Junior Software Developer</span>
+            </div>
+            <p class="hero-description">
+              Results-driven fifth-year Computer Science and Engineering student at the MIIT specializing in mobile and web application development. Experienced in designing user-friendly systems using Flutter, Java, Firebase, and HTML/CSS/JavaScript. Eager to leverage technical and analytical skills in an entry-level software development position.
+            </p>
+            <div class="hero-buttons">
+              <a href="#projects" class="btn btn-primary">
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                  <polygon points="12 2 2 7 12 12 22 7 12 2"></polygon>
+                  <polyline points="2 17 12 22 22 17"></polyline>
+                  <polyline points="2 12 12 17 22 12"></polyline>
+                </svg>
+                <span>View My Projects</span>
+              </a>
+              <a href="files/Phyo-Myat-Htoo-Sint.pdf" download="Phyo-Myat-Htoo-Sint_CV.pdf" class="btn btn-secondary" title="Download Official CV (PDF)">
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                  <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"></path>
+                  <polyline points="7 10 12 15 17 10"></polyline>
+                  <line x1="12" y1="15" x2="12" y2="3"></line>
+                </svg>
+                <span>Download CV</span>
+              </a>
+            </div>
+            <div class="hero-socials">
+              <span class="social-label">Find Me On:</span>
+              <a href="https://github.com/Phyo-Myat-Htoo-Sint" target="_blank" rel="noopener noreferrer" class="social-icon-btn" aria-label="GitHub Profile">
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                  <path d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 0 0-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0 0 20 4.77 5.07 5.07 0 0 0 19.91 1S18.73.65 16 2.48a13.38 13.38 0 0 0-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 0 0 5 4.77a5.44 5.44 0 0 0-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 0 0 9 18.13V22"></path>
+                </svg>
+              </a>
+              <a href="https://www.linkedin.com/in/phyo-myat-htoo-sint-b944a9404/" target="_blank" rel="noopener noreferrer" class="social-icon-btn" aria-label="LinkedIn Profile">
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                  <path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z"></path>
+                  <rect x="2" y="9" width="4" height="12"></rect>
+                  <circle cx="4" cy="4" r="2"></circle>
+                </svg>
+              </a>
+              <a href="mailto:phyomyathtoosint@gmail.com" class="social-icon-btn" aria-label="Email Me">
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                  <path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"></path>
+                  <polyline points="22,6 12,13 2,6"></polyline>
+                </svg>
+              </a>
+            </div>
+          </div>
+
+          <!-- Hero Image with Ambient Glow -->
+          <div class="hero-image-wrapper reveal">
+            <div class="hero-image-glow"></div>
+            <div class="hero-image-container">
+              <div class="hero-image-inner">
+                <img src="images/projects/profile.png" alt="Phyo Myat Htoo Sint profile photo" class="hero-profile-img" />
+              </div>
+            </div>
+            <div class="hero-status-pill">
+              <span class="status-indicator"></span>
+              <span>Available for Internships</span>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- 2. ABOUT ME SECTION -->
+      <section id="about" class="section">
+        <div class="container">
+          <div class="section-header reveal">
+            <span class="section-tag">About Me</span>
+            <h2 class="section-title">Background & <span class="gradient-text">Aspirations</span></h2>
+            <p class="section-subtitle">
+              A glimpse into my software development journey, academic background, and professional goals.
+            </p>
+          </div>
+
+          <div class="about-grid">
+            <!-- Personal & Educational Background -->
+            <article class="about-card reveal">
+              <h3 class="about-card-title">
+                <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                  <path d="M20 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2"></path>
+                  <circle cx="12" cy="7" r="4"></circle>
+                </svg>
+                <span>Personal Story & Education</span>
+              </h3>
+              <p>
+                Results-driven fifth-year Computer Science and Engineering student at the <strong>Myanmar Institute of Information Technology (MIIT)</strong> specializing in mobile and web application development.
+              </p>
+              <p>
+                Experienced in designing user-friendly systems using <strong>Flutter, Java, Firebase, and HTML/CSS/JavaScript</strong> through academic and real-world projects. I have developed solid fundamentals in data structures, algorithms, database management, and web architectures. Eager to leverage technical and analytical skills in an entry-level software development position.
+              </p>
+              <div class="about-chips">
+                <span class="about-chip">MIIT 5th-Year Student</span>
+                <span class="about-chip">B.E.(Hons.) Computer Science</span>
+                <span class="about-chip">Mobile &amp; Web Focus</span>
+                <span class="about-chip">Team Collaboration</span>
+                <span class="about-chip">Critical Thinking</span>
+              </div>
+            </article>
+
+            <!-- Career Interests & Goals -->
+            <article class="about-card reveal">
+              <h3 class="about-card-title">
+                <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                  <polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"></polygon>
+                </svg>
+                <span>Career Interests & Goals</span>
+              </h3>
+              <p>
+                My primary technical focus is on <strong>Mobile Application Development (Flutter)</strong>, <strong>Web Development (HTML/CSS/JavaScript, Python/Django)</strong>, and <strong>Embedded IoT &amp; Hardware systems (Arduino)</strong>.
+              </p>
+              <ul class="goals-list">
+                <li class="goal-item">
+                  <span class="goal-bullet">✦</span>
+                  <div class="goal-text">
+                    <strong>Short-term Goal:</strong> Secure an entry-level software engineering or internship role where I can actively contribute to production-grade mobile/web systems, learn industry best practices, and deliver meaningful impact.
+                  </div>
+                </li>
+                <li class="goal-item">
+                  <span class="goal-bullet">✦</span>
+                  <div class="goal-text">
+                    <strong>Long-term Goal:</strong> Grow into a lead software engineer, architecting scalable cross-platform applications and innovative technology solutions.
+                  </div>
+                </li>
+              </ul>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <!-- 3. TECHNICAL SKILLS SECTION -->
+      <section id="skills" class="section">
+        <div class="container">
+          <div class="section-header reveal">
+            <span class="section-tag">Skills & Tooling</span>
+            <h2 class="section-title">Technical <span class="gradient-text">Proficiencies</span></h2>
+            <p class="section-subtitle">
+              Languages, libraries, frameworks, databases, and development tools I work with.
+            </p>
+          </div>
+
+          <!-- Skills Category Filter Buttons -->
+          <div class="skills-controls reveal" id="skills-filter-container">
+            <!-- Dynamically populated via script.js -->
+          </div>
+
+          <!-- Dynamic Skills Cards Grid -->
+          <div class="skills-grid" id="skills-grid-container">
+            <!-- Dynamically populated via script.js -->
+          </div>
+        </div>
+      </section>
+
+      <!-- 4. PROJECTS PORTFOLIO SECTION -->
+      <section id="projects" class="section">
+        <div class="container">
+          <div class="section-header reveal">
+            <span class="section-tag">Portfolio Showcase</span>
+            <h2 class="section-title">Featured <span class="gradient-text">Projects</span></h2>
+            <p class="section-subtitle">
+              Real projects developed across academic coursework and personal software engineering builds.
+            </p>
+          </div>
+
+          <!-- Category Filter Bar -->
+          <div class="projects-filter-bar reveal" id="projects-filter-container">
+            <button class="filter-btn active" data-category="All">All Projects</button>
+            <button class="filter-btn" data-category="Mobile Apps">Mobile Apps</button>
+            <button class="filter-btn" data-category="Web Development">Web Development</button>
+            <button class="filter-btn" data-category="AI / Machine Learning">AI / Machine Learning</button>
+            <button class="filter-btn" data-category="Hardware & Tools">Hardware &amp; Tools</button>
+          </div>
+
+          <!-- Dynamic Projects Grid (Filled solely with user's CV projects) -->
+          <div class="projects-grid" id="projects-grid">
+            <!-- Dynamically rendered via renderProjects() in script.js -->
+          </div>
+        </div>
+      </section>
+
+      <!-- 5. EDUCATION SECTION -->
+      <section id="education" class="section">
+        <div class="container">
+          <div class="section-header reveal">
+            <span class="section-tag">Academic Journey</span>
+            <h2 class="section-title">Education & <span class="gradient-text">Credentials</span></h2>
+            <p class="section-subtitle">
+              Formal university degree, language diplomas, and academic background from my CV.
+            </p>
+          </div>
+
+          <div class="timeline-wrapper">
+            <!-- MIIT Degree Timeline Item -->
+            <div class="timeline-item reveal">
+              <div class="timeline-dot"></div>
+              <article class="timeline-card">
+                <div class="timeline-meta">
+                  <h3 class="timeline-institution">Myanmar Institute of Information Technology (MIIT)</h3>
+                  <span class="timeline-badge">2022 - 2027</span>
+                </div>
+                <div class="timeline-degree">
+                  B.E.(Hons.) in Computer Science &amp; Engineering
+                </div>
+                <p style="color: var(--text-secondary); line-height: 1.6; margin-bottom: 1rem;">
+                  5-year Bachelor of Engineering (B.E.) (Hons.) in Computer Science &amp; Engineering (CSE). The program emphasizes a strong foundation in core computer science areas, engineering sciences, mathematics, and includes a mandatory capstone project.
+                </p>
+                <h4 class="timeline-highlights-title">Key Academic Highlights & Coursework</h4>
+                <ul class="timeline-achievements">
+                  <li>In-depth coursework in Data Structures, Algorithms, Database Management Systems (MySQL), and Web Architectures.</li>
+                  <li>Specialized mobile and web application development using Flutter, Firebase, Java, Python, and JavaScript.</li>
+                  <li>Hands-on laboratory hardware engineering projects with Arduino and sensor automation.</li>
+                </ul>
+              </article>
+            </div>
+
+            <!-- MUFL Diploma Timeline Item -->
+            <div class="timeline-item reveal">
+              <div class="timeline-dot"></div>
+              <article class="timeline-card">
+                <div class="timeline-meta">
+                  <h3 class="timeline-institution">Mandalay University of Foreign Language (MUFL)</h3>
+                  <span class="timeline-badge">2024 - 2025</span>
+                </div>
+                <div class="timeline-degree">
+                  Diploma in English
+                </div>
+                <p style="color: var(--text-secondary); line-height: 1.6; margin-bottom: 1rem;">
+                  Diploma in English (3 months for each level: Basic, Intermediate, Advanced) run by the Centre of Human Resource in the study of several Asian and European languages.
+                </p>
+                <h4 class="timeline-highlights-title">Core Competencies Developed</h4>
+                <ul class="timeline-achievements">
+                  <li>Advanced professional and technical English communication and documentation.</li>
+                  <li>Cross-cultural team collaboration and technical presentation skills.</li>
+                </ul>
+              </article>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- 6. CONTACT SECTION -->
+      <section id="contact" class="section">
+        <div class="container">
+          <div class="section-header reveal">
+            <span class="section-tag">Get In Touch</span>
+            <h2 class="section-title">Let's <span class="gradient-text">Connect</span></h2>
+            <p class="section-subtitle">
+              Have an entry-level software development opening, internship role, or project inquiry? Feel free to reach out directly.
+            </p>
+          </div>
+
+          <div class="contact-center-wrapper" style="display: flex; flex-direction: column; justify-content: center; align-items: center; width: 100%; margin: 0 auto;">
+            <!-- Contact Details & Socials -->
+            <div class="contact-info-card reveal" style="width: 100%; max-width: 580px; margin: 0 auto;">
+              <h3 class="contact-info-title">Contact Information</h3>
+              <p class="contact-info-desc">
+                Eager to leverage technical and analytical skills in an entry-level software development position. My inbox is always open.
+              </p>
+
+              <div class="contact-channels">
+                <!-- Email -->
+                <div class="contact-channel-item">
+                  <div class="channel-icon">
+                    <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                      <path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"></path>
+                      <polyline points="22,6 12,13 2,6"></polyline>
+                    </svg>
+                  </div>
+                  <div class="channel-details">
+                    <span class="channel-name">Email Address</span>
+                    <a href="mailto:phyomyathtoosint@gmail.com" class="channel-value">phyomyathtoosint@gmail.com</a>
+                  </div>
+                </div>
+
+                <!-- GitHub -->
+                <div class="contact-channel-item">
+                  <div class="channel-icon">
+                    <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                      <path d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 0 0-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0 0 20 4.77 5.07 5.07 0 0 0 19.91 1S18.73.65 16 2.48a13.38 13.38 0 0 0-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 0 0 5 4.77a5.44 5.44 0 0 0-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 0 0 9 18.13V22"></path>
+                    </svg>
+                  </div>
+                  <div class="channel-details">
+                    <span class="channel-name">GitHub</span>
+                    <a href="https://github.com/Phyo-Myat-Htoo-Sint" target="_blank" rel="noopener noreferrer" class="channel-value">github.com/Phyo-Myat-Htoo-Sint</a>
+                  </div>
+                </div>
+
+                <!-- LinkedIn -->
+                <div class="contact-channel-item">
+                  <div class="channel-icon">
+                    <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                      <path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z"></path>
+                      <rect x="2" y="9" width="4" height="12"></rect>
+                      <circle cx="4" cy="4" r="2"></circle>
+                    </svg>
+                  </div>
+                  <div class="channel-details">
+                    <span class="channel-name">LinkedIn</span>
+                    <a href="https://www.linkedin.com/in/phyo-myat-htoo-sint-b944a9404/" target="_blank" rel="noopener noreferrer" class="channel-value">linkedin.com/in/phyo-myat-htoo-sint</a>
+                  </div>
+                </div>
+              </div>
+
+              <button class="btn btn-secondary" id="copy-email-btn" style="width: 100%;">
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                  <rect x="9" y="9" width="13" height="13" rx="2" ry="2"></rect>
+                  <path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"></path>
+                </svg>
+                <span>Copy Email to Clipboard</span>
+              </button>
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <!-- FOOTER -->
+    <footer class="footer">
+      <div class="container">
+        <div class="footer-content">
+          <div class="footer-brand">
+            <h3>Phyo Myat Htoo Sint</h3>
+            <p>Computer Science Student | Junior Software Developer</p>
+          </div>
+
+          <div class="footer-socials">
+            <a href="https://github.com/Phyo-Myat-Htoo-Sint" target="_blank" rel="noopener noreferrer" class="social-icon-btn" aria-label="GitHub">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 0 0-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0 0 20 4.77 5.07 5.07 0 0 0 19.91 1S18.73.65 16 2.48a13.38 13.38 0 0 0-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 0 0 5 4.77a5.44 5.44 0 0 0-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 0 0 9 18.13V22"></path>
+              </svg>
+            </a>
+            <a href="https://www.linkedin.com/in/phyo-myat-htoo-sint-b944a9404/" target="_blank" rel="noopener noreferrer" class="social-icon-btn" aria-label="LinkedIn">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z"></path>
+                <rect x="2" y="9" width="4" height="12"></rect>
+                <circle cx="4" cy="4" r="2"></circle>
+              </svg>
+            </a>
+            <a href="mailto:phyomyathtoosint@gmail.com" class="social-icon-btn" aria-label="Email">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"></path>
+                <polyline points="22,6 12,13 2,6"></polyline>
+              </svg>
+            </a>
+          </div>
+        </div>
+
+        <div class="footer-bottom">
+          <p>© <span id="current-year">2026</span> Phyo Myat Htoo Sint. Designed &amp; Developed by Me.</p>
+          <button class="scroll-top-btn" id="scroll-top-btn" aria-label="Scroll back to top" title="Back to top">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+              <polyline points="18 15 12 9 6 15"></polyline>
+            </svg>
+          </button>
+        </div>
+      </div>
+    </footer>
+
+    <!-- PROJECT UI GALLERY LIGHTBOX MODAL -->
+    <div class="modal-backdrop gallery-modal-backdrop" id="gallery-modal" role="dialog" aria-modal="true" aria-labelledby="gallery-modal-title">
+      <div class="modal-dialog gallery-modal-dialog">
+        <div class="modal-header">
+          <div>
+            <h3 class="modal-title" id="gallery-modal-title">Project UI Gallery</h3>
+            <span id="gallery-modal-subtitle" class="gallery-modal-subtitle"></span>
+          </div>
+          <button class="modal-close-btn" id="gallery-close-btn" aria-label="Close gallery">&times;</button>
+        </div>
+        <div class="gallery-modal-body">
+          <div class="gallery-stage">
+            <button class="slider-arrow prev gallery-nav-btn" id="gallery-prev-btn" aria-label="Previous UI photo">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="15 18 9 12 15 6"></polyline></svg>
+            </button>
+            <img id="gallery-main-img" src="" alt="Project UI Preview" />
+            <button class="slider-arrow next gallery-nav-btn" id="gallery-next-btn" aria-label="Next UI photo">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="9 18 15 12 9 6"></polyline></svg>
+            </button>
+          </div>
+          <div class="gallery-counter" id="gallery-counter"></div>
+          <div class="gallery-thumbs-row" id="gallery-thumbs-row"></div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Vanilla JavaScript Entry Point -->
+    <script src="script.js?v=9" type="module"></script>
+  </body>
+</html>
